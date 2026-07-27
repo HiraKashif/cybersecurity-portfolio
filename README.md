@@ -1,94 +1,91 @@
-# Cybersecurity Portfolio
+# Hira Kashif | Cybersecurity Portfolio
 
-Information Security and IS Audit professional developing expertise in Governance, Risk & Compliance (GRC), security assessments, threat intelligence, and technical security analysis.
+Information Security & IS Audit Analyst focused on cybersecurity governance, threat intelligence, security assessment, and technical analysis.
 
-This portfolio contains cybersecurity investigations, security research, vulnerability assessments, and practical projects demonstrating my understanding of both security controls and technical attack methodologies.
+## About Me
 
----
+I am a cybersecurity professional developing expertise across:
 
-## Professional Focus
-
-- Governance, Risk & Compliance (GRC)
-- Information Security Auditing
+- Information Security Governance
 - Risk Assessment
-- Security Controls Evaluation
+- Security Auditing
 - Threat Intelligence
-- Vulnerability Management
-- Security Operations
+- Malware Triage
+- Vulnerability Analysis
+
+My approach combines security documentation and compliance understanding with hands-on technical investigation skills.
 
 ---
 
-## Skills
+# Featured Projects
 
-### GRC & Audit
+## Threat Intelligence Investigation — Archive-Based Malware Delivery Analysis
 
+A sanitized threat intelligence case study analyzing a suspicious archive-based delivery mechanism.
+
+### Areas Covered
+
+- OSINT investigation
+- Domain and infrastructure analysis
+- Reputation assessment
+- Malware triage
+- Static file analysis
+- MITRE ATT&CK mapping
 - Risk assessment
-- Control evaluation
-- Compliance mapping
-- Audit documentation
-- Evidence collection
-- Security frameworks:
-  - NIST
-  - ISO 27001 concepts
-  - SAMA
-  - HIPAA/PHIPA concepts
 
-### Technical Security
-
-- Threat intelligence investigation
-- OSINT reconnaissance
-- Vulnerability assessment
-- Malware analysis fundamentals
-- Network security analysis
-
-### Tools
-
-- Nessus
-- Wireshark
-- Nmap
-- Shodan
-- VirusTotal
-- Ghidra
-- Metasploit
-- SIEM platforms
-
----
-
-## Projects
-
-### Threat Intelligence Investigation: Archive-Based Malware Delivery Analysis
-
-A sanitized threat intelligence case study analyzing a suspicious archive-based malware delivery mechanism.
-
-The investigation covered:
-
-- URL reputation analysis
-- Domain and DNS investigation
-- Infrastructure analysis
-- File behavior analysis
-- Risk assessment
-- Security reporting
-
-Skills demonstrated:
+### Skills Demonstrated
 
 - Threat intelligence workflow
-- Malware triage
-- IOC analysis
-- Security documentation
+- Security investigation methodology
+- Technical reporting
+- Threat classification
+
+📄 [View Full Investigation Report](threat-intelligence/archive-malware-delivery-analysis/Threat_Intelligence_Investigation_Report.pdf)
 
 ---
 
-## Certifications
+# Certifications
 
-- Certified Ethical Hacker (CEH)
-- Cisco Ethical Hacker
-- Cyber Security Training (CEH, CHFI)
+- Certified Ethical Hacker (CEH) — EC-Council
+- Ethical Hacker — Cisco Networking Academy
+- Cyber Security (CEH, CHFI) — DF2 Solutions
 
 ---
 
-## Currently Learning
+# Technical Skills
 
-- Advanced threat intelligence
-- Security governance frameworks
-- Detection engineering
-- Malware analysis techniques
+## Security & Analysis
+
+- Threat Intelligence
+- OSINT
+- Vulnerability Assessment
+- Malware Analysis Fundamentals
+- Risk Assessment
+- Security Documentation
+
+## Tools
+
+- VirusTotal
+- Shodan
+- URLScan.io
+- WHOIS
+- Wireshark
+- Nmap
+- Ghidra
+- FLARE VM
+
+---
+
+# Professional Interests
+
+- Security Operations
+- Threat Analysis
+- Governance, Risk & Compliance (GRC)
+- Incident Response
+- Cybersecurity Research
+
+---
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/hira-kashif016
