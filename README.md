@@ -2,6 +2,14 @@
 
 Information Security & IS Audit Analyst focused on cybersecurity governance, threat intelligence, security assessment, and technical analysis.
 
+## Professional Focus
+
+- Governance, Risk & Compliance (GRC)
+- Threat Intelligence & OSINT Investigation
+- Security Assessment and Vulnerability Analysis
+- Malware Triage and Incident Investigation
+- Cybersecurity Documentation and Reporting
+
 ## About Me
 
 I am a cybersecurity professional developing expertise across:
